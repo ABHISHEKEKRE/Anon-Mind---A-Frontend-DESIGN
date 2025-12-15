@@ -1,0 +1,53 @@
+body {
+    background-color: #000;
+   }
+   
+   .nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    background-color: #CAA295;
+   }
+   
+   .logo {
+    color: #000;
+    font-size: 1.5rem;
+   }
+   
+   .home-link {
+    color: #000;
+    text-decoration: none;
+   }
+   
+   .home-link:hover {
+    color: #fff;
+   }
+   
+   .meeting-link-container {
+    background-color: #CAA295;
+    padding: 2rem;
+    border-radius: 1rem;
+    margin: 2rem auto;
+    width: 30rem;
+    text-align: center;
+   }
+   
+   .meeting-link-container h2 {
+    margin-bottom: 1rem;
+   }
+   
+   .meeting-link {
+    display: block;
+    background-color: #000;
+    color: #fffbfb;
+    padding: 0.5rem 1rem;
+    border-radius: 0.25rem;
+    text-decoration: none;
+    margin-bottom: 1rem;
+   }
+   
+   .meeting-link:hover {
+    background-color: #eee9e8;
+    color: #000;
+   }

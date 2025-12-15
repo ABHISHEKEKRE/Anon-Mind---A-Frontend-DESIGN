@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html >
+    <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>American movies </title>
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/3.5.0/remixicon.css" crossorigin="">
+
+      <!--=============== SWIPER CSS ===============-->
+      <link rel="stylesheet" href="css/swiper-bundle.min.css">
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+        <link rel="stylesheet" href="home.css">
+        
+        <script src="js/swiper-bundle.min.js"></script>
+        <script src="app.js" defer></script>
+        <!-- Add these lines to include Bootstrap and jQuery -->
+        
+         <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+        <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+    </head>
+    <body>
+        <div>
+           
+            <nav class="navbar navbar-expand-lg fixed-top">
+                <div class="container1">
+                    <button id="home">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                            class="bi bi-house" viewBox="0 0 16 16">
+                            <path
+                                d="M8.707 1.5a1 1 0 0 0-1.414 0L.646 8.146a.5.5 0 0 0 .708.708L2 8.207V13.5A1.5 1.5 0 0 0 3.5 15h9a1.5 1.5 0 0 0 1.5-1.5V8.207l.646.647a.5.5 0 0 0 .708-.708L13 5.793V2.5a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5v1.293zM13 7.207V13.5a.5.5 0 0 1-.5.5h-9a.5.5 0 0 1-.5-.5V7.207l5-5z" />
+                        </svg>
+                        Home
+                    </button>
+                </div>
+                    <div class="container2">
+                     <button id="na1">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-film" viewBox="0 0 16 16">
+                            <path d="M0 1a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H1a1 1 0 0 1-1-1zm4 0v6h8V1zm8 8H4v6h8zM1 1v2h2V1zm2 3H1v2h2zM1 7v2h2V7zm2 3H1v2h2zm-2 3v2h2v-2zM15 1h-2v2h2zm-2 3v2h2V4zm2 3h-2v2h2zm-2 3v2h2v-2zm2 3h-2v2h2z"/>
+                          </svg><span style="padding-left: 9px;">Movies</span>
+                          
+                     </button>
+                     <button id="na2">
+ 
+                        <img src="C:\Users\ACER\Pictures\tv4.png" alt="" class="src">
+                        Tv-shows 
+                   </button>
+                       <span id="webname"> Website name</span>
+                    </div>
+                    <button id="dark">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-moon-fill" viewBox="0 0 16 16">
+                            <path d="M6 .278a.77.77 0 0 1 .08.858 7.2 7.2 0 0 0-.878 3.46c0 4.021 3.278 7.277 7.318 7.277q.792-.001 1.533-.16a.79.79 0 0 1 .81.316.73.73 0 0 1-.031.893A8.35 8.35 0 0 1 8.344 16C3.734 16 0 12.286 0 7.71 0 4.266 2.114 1.312 5.124.06A.75.75 0 0 1 6 .278"/>
+                          </svg>
+                          
+                    </button>
+                    <button id="na3">
+                       Genre  
+                       
+                    </button>
+            </nav>
+
+        </div>
+        <div class="video-container"  >
+          
+            <video id="f1" controls muted >
+              <source src="E:\WEBSITE FOR MOVIES\sci-fi.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+          </video><!--
+          <video controls id="f2">
+            <source src="C:\Users\ACER\Downloads\255 Intro to Events.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+           </video>
+            <video  controls id="f3">
+          <source src="C:\Users\ACER\Downloads\255 Intro to Events.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+            </video>
+            
+              <video controls 
+              height="800px"
+              width="1800px" id="f4" >
+                <source src="E:\WEBSITE FOR MOVIES\sci-fi.mp4" type="video/mp4">
+      
+              </video>
+        <video width="1800px" height="800" controls id="f5">
+          <source src="C:\Users\ACER\Downloads\255 Intro to Events.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+      </video>
+      <video width="1800px" height="800" controls id="f6">
+        <source src="C:\Users\ACER\Downloads\255 Intro to Events.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>-->
+
+    
+        <button id="scroll" > <svg xmlns="http://www.w3.org/2000/svg"  fill="currentColor" class="bi bi-arrow-left-square-fill" viewBox="0 0 16 16">
+            <path d="M16 14a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2zm-4.5-6.5H5.707l2.147-2.146a.5.5 0 1 0-.708-.708l-3 3a.5.5 0 0 0 0 .708l3 3a.5.5 0 0 0 .708-.708L5.707 8.5H11.5a.5.5 0 0 0 0-1"/>
+          </svg></button>
+         
+        <button id="scrollri">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="bi bi-arrow-right-square-fill" viewBox="0 0 16 16">
+            <path d="M0 14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H2a2 2 0 0 0-2 2zm4.5-6.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5a.5.5 0 0 1 0-1"/>
+          </svg>
+          </button>
+   
+            <div id="ff">
+        
+
+            </div>
+            <div id="of">
+            
+    
+            </div>
+            <div id="oof">
+            
+    
+            </div>
+    </div>
+          
+    <div class="sabkabaap">
+    <section class="container ">
+        <div class="card__container swiper">
+          <div class="card__content swiper-slide">
+              <div class="swiper-wrapper">
+                    <article class="card__article ">
+                       <div class="card__image">
+                          <img src="E:\WEBSITE FOR MOVIES\images\action\Kingsman.jpg" alt="image" class="card__img">
+                          <div class="card__shadow"></div>
+                       </div>   
+                       <div class="card__data">
+                          
+                          <span class="card__description">
+                            Kingsman is a British multimedia franchise that follows the missions of Agent Galahad of Kingsman, a fictional secret service organization. 
+                          </span> 
+                          <a href="#" class="card__button">View More</a>
+                       </div>
+                    </article>
+                    <article class="card__article swiper-slide">
+                       <div class="card__image">
+                         <img src="E:\WEBSITE FOR MOVIES\images\action\Matrix.jpg" alt="image" class="card__img">
+                         <div class="card__shadow"></div>
+                        </div>
+                       <div class="card__data">
+                         
+                         <span class="card__description">
+                      The story follows Neo, a regular guy who discovers that the world he thought was real was actually The Matrix, a computer program developed by machines to use human beings as batteries.
+                         </span>
+                         <a href="#" class="card__button">View More</a>
+                      </div>
+  
+                    </article>
+               
+                    <article class="card__article swiper-slide">
+                       <div class="card__image">
+                         <img src="E:\WEBSITE FOR MOVIES\images\action\worldwarz.jpg" alt="image" class="card__img">
+                         <div class="card__shadow"></div>
+                       </div>
+       
+                       <div class="card__data">
+                         <span class="card__description">
+                          World War Z: An Oral History of the Zombie War is a 2006 zombie apocalyptic horror novel written by American author Max Brooks.
+                         </span>    
+                         <a href="#" class="card__button">View More</a>
+                       </div>
+                    </article>     
+                    <article class="card__article swiper-slide">
+                       <div class="card__image">
+                         <img src="E:\WEBSITE FOR MOVIES\images\action\tomorrowland.png" alt="image" class="card__img">
+                         <div class="card__shadow"></div>
+                       </div>
+                       <div class="card__data">
+                         
+                         <span class="card__description">
+                            Passionate about development and design, 
+                            I carry out projects at the request of users.
+                         </span>     
+                         <a href="#" class="card__button">View More</a>
+                       </div>
+                    </article>
+                    <article class="card__article swiper-slide">
+                       <div class="card__image">
+                         <img src="E:\WEBSITE FOR MOVIES\images\action\hitman.png" alt="image" class="card__img">
+                         <div class="card__shadow"></div>
+                       </div>    
+                       <div class="card__data">
+                         
+                         <p class="card__description">
+                            Passionate about development and design, 
+                            I carry out projects at the request of users.
+                         </p>
+       
+                          <a href="#" class="card__button">View More</a>
+                       </div>
+                    </article>
+              </div>
+           </div>
+        </div>
+       
+             <div class="swiper-button-prev">
+              <i class="ri-arrow-left-s-line"></i>
+             </div>
+             <div class="swiper-button-next">
+              <i class="ri-arrow-right-s-line"></i>
+             </div>
+           </div>
+          </section>
+        </div>
+         <section class=""></section>
+         <button onclick="print_current_page()" style="color:aliceblue;">print this page</button>
+  </body>
+       
